@@ -1,0 +1,3 @@
+#persistent property
+#Thu Nov 26 06:38:33 CET 2026
+persistent.property.name=toto tata titi
